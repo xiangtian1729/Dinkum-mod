@@ -29,15 +29,15 @@
 
 适用 Steam 版 Dinkum · Windows 64 位 · BepInEx 6.0.0-pre.1（Unity Mono x64）
 
-**只需选一个包。** 已经装了 1.3.0 的玩家可以先在主菜单检查更新。若旧版连不上 GitHub，请下载精简包，退出游戏后手动升级一次。
+**只需选一个包。** 已安装管理器的玩家可以先在主菜单检查更新。若旧版连不上 GitHub，请退出游戏后用精简包手动升级。
 
 | 你的游戏环境 | 下载 | 包含内容 |
 | --- | --- | --- |
-| 从未装过模组 | [启动包 · 615 KiB](https://github.com/xiangtian1729/Dinkum-mod/releases/download/v2026.12.25-2/IslandMods-1.3.1-Starter.zip) | BepInEx、管理器和启动组件。进游戏后下载其余 9 个模组。 |
-| 已有兼容的 BepInEx 6 | [精简包 · 36 KiB](https://github.com/xiangtian1729/Dinkum-mod/releases/download/v2026.12.25-2/IslandMods-1.3.1-ManagerOnly.zip) | 只含管理器和启动组件，保留原加载器。 |
-| 已有兼容的 BepInEx 6，想一次装齐 | [11 组件整包 · 33.5 MiB](https://github.com/xiangtian1729/Dinkum-mod/releases/download/v2026.12.25-2/Dinkum-Modpack-v2026.12.25-2.zip) | 含全部 11 个组件，不含 BepInEx，适合游戏内下载困难的玩家。 |
+| 从未装过模组 | [启动包 · 615 KiB](https://github.com/xiangtian1729/Dinkum-mod/releases/download/v2026.12.25-3/IslandMods-1.3.1-Starter.zip) | BepInEx、管理器和启动组件。进游戏后下载其余 9 个模组。 |
+| 已有兼容的 BepInEx 6 | [精简包 · 36 KiB](https://github.com/xiangtian1729/Dinkum-mod/releases/download/v2026.12.25-3/IslandMods-1.3.1-ManagerOnly.zip) | 只含管理器和启动组件，保留原加载器。 |
+| 已有兼容的 BepInEx 6，想一次装齐 | [11 组件整包 · 33.5 MiB](https://github.com/xiangtian1729/Dinkum-mod/releases/download/v2026.12.25-3/Dinkum-Modpack-v2026.12.25-3.zip) | 含全部 11 个组件，不含 BepInEx，适合游戏内下载困难的玩家。 |
 
-[本版发布说明](https://github.com/xiangtian1729/Dinkum-mod/releases/tag/v2026.12.25-2) · [全部版本](https://github.com/xiangtian1729/Dinkum-mod/releases) · [模组清单](#模组清单)
+[本版发布说明](https://github.com/xiangtian1729/Dinkum-mod/releases/tag/v2026.12.25-3) · [全部版本](https://github.com/xiangtian1729/Dinkum-mod/releases) · [模组清单](#模组清单)
 
 ## 首次安装
 
@@ -68,14 +68,14 @@ Dinkum/
 <details>
 <summary>展开查看全部组件、版本与玩法</summary>
 
-以下版本随 `v2026.12.25-2` 整包提供。
+以下版本随 `v2026.12.25-3` 整包提供。
 
 | 模组 | 版本 | 玩法与用途 |
 | --- | --- | --- |
 | Bond Balls · 大师球 | 1.1.0 | 在工作台制作三种大师球，捕捉野生动物并召出伙伴协助战斗。 |
 | Hunter Kit · 猎人装备 | 1.0.1 | 制作猎人服装和饰品，为猎人头盔换上短檐猎帽外观。 |
-| Extra Monsters · 额外怪物 | 3.5.3 | 流星雨预报当天去公告板接悬赏，日落后挑战神秘人，获得暗影宝珠召唤援军。 |
-| Wizard Staff · 巫师法杖 | 1.0.0 | 用岩石法杖、珍珠和雷电囊制作，施放可连续命中三个敌人的连锁闪电。 |
+| Extra Monsters · 额外怪物 | 3.5.5 | 流星雨预报当天去公告板接悬赏，日落后挑战神秘人，获得暗影宝珠召唤援军。 |
+| Wizard Staff · 巫师法杖 | 1.1.0 | 用岩石法杖、珍珠和雷电囊制作，施放可连续命中三个敌人的连锁闪电。 |
 | Island Planner · 岛屿规划 | 1.5.0 | 主岛户外按 **P**，选两个对角格预览范围，再确认批量施工。 |
 | Shared Island Progress · 岛屿进度共享 | 1.1.0 | 让访客参与部分岛屿进度和任务，例如富兰克林的「A Rare Ore」。 |
 | MPFix · 联机兼容补丁 | 1.1.0 | 处理多人模式下商店、物品说明和连续投料的兼容问题。 |
@@ -99,9 +99,9 @@ Dinkum/
 
 - **找不到设置入口**　确认安装的是 Unity Mono x64 前置，检查上面的目录层级，再打开 `BepInEx/LogOutput.log` 搜索 `Island Mods`。
 - **提示 gameMvid 不匹配**　当前游戏程序集与发布包不兼容。请核对游戏版本或等待适配，避免强行覆盖 DLL。
-- **下载校验**　[本版 pack.json](https://github.com/xiangtian1729/Dinkum-mod/releases/download/v2026.12.25-2/pack.json) 列出了每个 DLL 的路径、大小和 SHA256。[最新更新清单](https://github.com/xiangtian1729/Dinkum-mod/releases/latest/download/pack.json) 供游戏内更新使用，无需手动安装。
-- **启动包 SHA256**　`A516B3BDA3F6F10780AECEB816BD56D4371487EC6ACCF8A25893CA9AA2F01800`
-- **精简包 SHA256**　`495A774233CEE8AAA8756FDD732EE8ECB0D93637CCFFF68769978FA10B992135`
-- **整包 SHA256**　`47D7D82C5CED9C181A18AF9A59D70F5E982048D092D16354076AAE0C77FE39D3`
+- **下载校验**　[本版 pack.json](https://github.com/xiangtian1729/Dinkum-mod/releases/download/v2026.12.25-3/pack.json) 列出了每个 DLL 的路径、大小和 SHA256。[最新更新清单](https://github.com/xiangtian1729/Dinkum-mod/releases/latest/download/pack.json) 供游戏内更新使用，无需手动安装。
+- **启动包 SHA256**　`D6EEECD583CEF0B4DE9CA34C8FE7611694497839EEB9E3EC21442D20C2676235`
+- **精简包 SHA256**　`71F369A726CF2EE5DF7CECFBD44B6442F3618E4E40D9D355E02ABF849D3B5AF0`
+- **整包 SHA256**　`4433F1F9D014AF79B2F28A32499E289636BBF250B07EC1C5CABF6F09841805C7`
 
 </details>
