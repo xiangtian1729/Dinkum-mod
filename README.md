@@ -1,6 +1,6 @@
 # Dinkum 联机模组整合包
 
-和朋友一起建岛、抓伙伴、打首领。整合包提供 11 个组件，支持游戏内一键更新。
+和朋友一起建岛、抓伙伴、打首领。整合包提供 12 个组件，支持游戏内一键更新。
 
 [下载安装](#download)　·　[模组清单](#模组清单)　·　[联机说明](#更新与联机)
 
@@ -25,7 +25,7 @@
 
 <a name="download"></a>
 
-## 下载 Island Mods 1.3.1
+## 下载 Island Mods 1.3.3
 
 适用 Steam 版 Dinkum · Windows 64 位 · BepInEx 6.0.0-pre.1（Unity Mono x64）
 
@@ -33,11 +33,11 @@
 
 | 你的游戏环境 | 下载 | 包含内容 |
 | --- | --- | --- |
-| 从未装过模组 | [启动包 · 615 KiB](https://github.com/xiangtian1729/Dinkum-mod/releases/download/v2026.12.25-3/IslandMods-1.3.1-Starter.zip) | BepInEx、管理器和启动组件。进游戏后下载其余 9 个模组。 |
-| 已有兼容的 BepInEx 6 | [精简包 · 36 KiB](https://github.com/xiangtian1729/Dinkum-mod/releases/download/v2026.12.25-3/IslandMods-1.3.1-ManagerOnly.zip) | 只含管理器和启动组件，保留原加载器。 |
-| 已有兼容的 BepInEx 6，想一次装齐 | [11 组件整包 · 33.5 MiB](https://github.com/xiangtian1729/Dinkum-mod/releases/download/v2026.12.25-3/Dinkum-Modpack-v2026.12.25-3.zip) | 含全部 11 个组件，不含 BepInEx，适合游戏内下载困难的玩家。 |
+| 从未装过模组 | [启动包 · 617 KiB](https://github.com/xiangtian1729/Dinkum-mod/releases/download/v2026.12.28-1/IslandMods-1.3.3-Starter.zip) | BepInEx、管理器和启动组件。进游戏后下载其余 10 个模组。 |
+| 已有兼容的 BepInEx 6 | [精简包 · 38 KiB](https://github.com/xiangtian1729/Dinkum-mod/releases/download/v2026.12.28-1/IslandMods-1.3.3-ManagerOnly.zip) | 只含管理器和启动组件，保留原加载器。 |
+| 已有兼容的 BepInEx 6，想一次装齐 | [12 组件整包 · 46.4 MiB](https://github.com/xiangtian1729/Dinkum-mod/releases/download/v2026.12.28-1/Dinkum-Modpack-v2026.12.28-1.zip) | 含全部 12 个组件，不含 BepInEx，适合游戏内下载困难的玩家。 |
 
-[本版发布说明](https://github.com/xiangtian1729/Dinkum-mod/releases/tag/v2026.12.25-3) · [全部版本](https://github.com/xiangtian1729/Dinkum-mod/releases) · [模组清单](#模组清单)
+[本版发布说明](https://github.com/xiangtian1729/Dinkum-mod/releases/tag/v2026.12.28-1) · [全部版本](https://github.com/xiangtian1729/Dinkum-mod/releases) · [模组清单](#模组清单)
 
 ## 首次安装
 
@@ -58,7 +58,7 @@ Dinkum/
     │   └── IslandModsBoot.dll
     └── plugins/
         ├── IslandMods.dll
-        └── … 其余 9 个插件
+        └── … 其余 10 个插件
 ```
 
 </details>
@@ -68,20 +68,21 @@ Dinkum/
 <details>
 <summary>展开查看全部组件、版本与玩法</summary>
 
-以下版本随 `v2026.12.25-3` 整包提供。
+以下版本随 `v2026.12.28-1` 整包提供。
 
 | 模组 | 版本 | 玩法与用途 |
 | --- | --- | --- |
 | Bond Balls · 大师球 | 1.1.0 | 在工作台制作三种大师球，捕捉野生动物并召出伙伴协助战斗。 |
 | Hunter Kit · 猎人装备 | 1.0.1 | 制作猎人服装和饰品，为猎人头盔换上短檐猎帽外观。 |
-| Extra Monsters · 额外怪物 | 3.5.5 | 流星雨预报当天去公告板接悬赏，日落后挑战神秘人，获得暗影宝珠召唤援军。 |
+| Extra Monsters · 额外怪物 | 3.6.1 | 流星雨预报当天去公告板接悬赏，日落后挑战神秘人，获得暗影宝珠召唤援军。 |
 | Wizard Staff · 巫师法杖 | 1.1.0 | 用岩石法杖、珍珠和雷电囊制作，施放可连续命中三个敌人的连锁闪电。 |
+| Ember Deep · 灰烬深庭 | 1.2.0 | 单人模式下，带 4 枚绿宝石碎片和 1 张矿井通行证，在当天首次下矿前选择第四层。取得四级载具许可证后，可向富兰克林委托炉心机甲，装上双锤交替挥击。 |
 | Island Planner · 岛屿规划 | 1.5.0 | 主岛户外按 **P**，选两个对角格预览范围，再确认批量施工。 |
 | Shared Island Progress · 岛屿进度共享 | 1.1.0 | 让访客参与部分岛屿进度和任务，例如富兰克林的「A Rare Ore」。 |
 | MPFix · 联机兼容补丁 | 1.1.0 | 处理多人模式下商店、物品说明和连续投料的兼容问题。 |
 | The Only QOL Mod Needed | 1.2.59 | 提供冲刺、二段跳、快捷收纳等可配置功能。 |
 | Expanded Shops · 商店扩展 | 1.0.41 | 扩充商店货架和目录选品。 |
-| Island Mods · 模组管理器 | 1.3.1 | 在游戏设置中切换模组、通过镜像更新，保留停用物品的编号。 |
+| Island Mods · 模组管理器 | 1.3.3 | 在游戏设置中切换模组、通过镜像更新，保留停用物品的编号。 |
 | Island Mods Boot · 启动组件 | 1.1.0 | 游戏启动时校验并应用暂存更新，再处理模组开关。 |
 
 </details>
@@ -91,7 +92,8 @@ Dinkum/
 - **更新已有安装**　回到主菜单，打开 **设置 → 游戏玩法 → 检查并更新模组**。管理器只下载有变化的文件，保留停用状态。下载完成后默认倒计时两秒重启，再点一次可以取消倒计时。
 - **镜像与直连**　默认仓库下会自动尝试三条镜像线路，失败后回退至 GitHub。若官方清单和 API 均不可用，管理器只能按内置清单补齐缺失文件，无法确认最新版本。若只想直连，在 `BepInEx/config/local.dinkum.islandmods.cfg` 的 `[Update]` 下设置 `Mirrors = direct`。
 - **在岛上更新**　请先睡觉存档再重启。强制重启会丢失未保存的进度。开关旁的星号表示下次启动生效。
-- **好友联机**　建议房主和访客使用同一游戏版本、同一整包。OnlyQol、Expanded Shops、大师球、猎人装备、额外怪物和巫师法杖需要全员保持版本和启用状态一致。进度共享建议仅在可信好友房使用。
+- **好友联机**　建议房主和访客使用同一游戏版本、同一整包。OnlyQol、Expanded Shops、大师球、猎人装备、额外怪物、巫师法杖和灰烬深庭需要全员保持版本和启用状态一致。进度共享建议仅在可信好友房使用。
+- **灰烬深庭**　第四层和机甲特技限单人，联机时机甲仅支持地面驾驶。请先更新整包再读档，避免用旧版管理器覆盖含新物品或机甲的存档。
 - **手动换版**　退出游戏并备份原文件，检查同名 `.dll` 和 `.dll.modoff`，只保留符合开关状态的一份。停用物品模组前请卸下装备、收回伙伴。遇到「模组未启用」占位物品时，先恢复对应模组，避免出售或丢弃。
 
 <details>
@@ -99,9 +101,9 @@ Dinkum/
 
 - **找不到设置入口**　确认安装的是 Unity Mono x64 前置，检查上面的目录层级，再打开 `BepInEx/LogOutput.log` 搜索 `Island Mods`。
 - **提示 gameMvid 不匹配**　当前游戏程序集与发布包不兼容。请核对游戏版本或等待适配，避免强行覆盖 DLL。
-- **下载校验**　[本版 pack.json](https://github.com/xiangtian1729/Dinkum-mod/releases/download/v2026.12.25-3/pack.json) 列出了每个 DLL 的路径、大小和 SHA256。[最新更新清单](https://github.com/xiangtian1729/Dinkum-mod/releases/latest/download/pack.json) 供游戏内更新使用，无需手动安装。
-- **启动包 SHA256**　`D6EEECD583CEF0B4DE9CA34C8FE7611694497839EEB9E3EC21442D20C2676235`
-- **精简包 SHA256**　`71F369A726CF2EE5DF7CECFBD44B6442F3618E4E40D9D355E02ABF849D3B5AF0`
-- **整包 SHA256**　`4433F1F9D014AF79B2F28A32499E289636BBF250B07EC1C5CABF6F09841805C7`
+- **下载校验**　[本版 pack.json](https://github.com/xiangtian1729/Dinkum-mod/releases/download/v2026.12.28-1/pack.json) 列出了每个 DLL 的路径、大小和 SHA256。[最新更新清单](https://github.com/xiangtian1729/Dinkum-mod/releases/latest/download/pack.json) 供游戏内更新使用，无需手动安装。
+- **启动包 SHA256**　`15567BCBE707B9D10F387066A7F7CC66D589392828E63FF56BDE228DFBA67598`
+- **精简包 SHA256**　`3CCB330E2B0E220A89C1F276181D4755843A4E2E08C7494A794B98E7D267D34B`
+- **整包 SHA256**　`D16342B05576829216EB4D6C4624288C43494E151F9AF561A4372287887BE2A2`
 
 </details>
