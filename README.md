@@ -25,7 +25,7 @@
 
 <a name="download"></a>
 
-## 下载 Island Mods 1.3.3
+## 下载 Island Mods 1.3.4
 
 适用 Steam 版 Dinkum · Windows 64 位 · BepInEx 6.0.0-pre.1（Unity Mono x64）
 
@@ -33,11 +33,11 @@
 
 | 你的游戏环境 | 下载 | 包含内容 |
 | --- | --- | --- |
-| 从未装过模组 | [启动包 · 617 KiB](https://github.com/xiangtian1729/Dinkum-mod/releases/download/v2026.12.28-2/IslandMods-1.3.3-Starter.zip) | BepInEx、管理器和启动组件。进游戏后下载其余 10 个模组。 |
-| 已有兼容的 BepInEx 6 | [精简包 · 38 KiB](https://github.com/xiangtian1729/Dinkum-mod/releases/download/v2026.12.28-2/IslandMods-1.3.3-ManagerOnly.zip) | 只含管理器和启动组件，保留原加载器。 |
-| 已有兼容的 BepInEx 6，想一次装齐 | [12 组件整包 · 46.4 MiB](https://github.com/xiangtian1729/Dinkum-mod/releases/download/v2026.12.28-2/Dinkum-Modpack-v2026.12.28-2.zip) | 含全部 12 个组件，不含 BepInEx，适合游戏内下载困难的玩家。 |
+| 从未装过模组 | [启动包 · 618 KiB](https://github.com/xiangtian1729/Dinkum-mod/releases/download/v2026.12.29-1/IslandMods-1.3.4-Starter.zip) | BepInEx、管理器和启动组件。进游戏后下载其余 10 个模组。 |
+| 已有兼容的 BepInEx 6 | [精简包 · 39 KiB](https://github.com/xiangtian1729/Dinkum-mod/releases/download/v2026.12.29-1/IslandMods-1.3.4-ManagerOnly.zip) | 只含管理器和启动组件，保留原加载器。 |
+| 已有兼容的 BepInEx 6，想一次装齐 | [12 组件整包 · 50.6 MiB](https://github.com/xiangtian1729/Dinkum-mod/releases/download/v2026.12.29-1/Dinkum-Modpack-v2026.12.29-1.zip) | 含全部 12 个组件，不含 BepInEx，适合游戏内下载困难的玩家。 |
 
-[本版发布说明](https://github.com/xiangtian1729/Dinkum-mod/releases/tag/v2026.12.28-2) · [全部版本](https://github.com/xiangtian1729/Dinkum-mod/releases) · [模组清单](#模组清单)
+[本版发布说明](https://github.com/xiangtian1729/Dinkum-mod/releases/tag/v2026.12.29-1) · [全部版本](https://github.com/xiangtian1729/Dinkum-mod/releases) · [模组清单](#模组清单)
 
 ## 首次安装
 
@@ -68,21 +68,21 @@ Dinkum/
 <details>
 <summary>展开查看全部组件、版本与玩法</summary>
 
-以下版本随 `v2026.12.28-2` 整包提供。
+以下版本随 `v2026.12.29-1` 整包提供。
 
 | 模组 | 版本 | 玩法与用途 |
 | --- | --- | --- |
 | Bond Balls · 大师球 | 1.1.0 | 在工作台制作三种大师球，捕捉野生动物并召出伙伴协助战斗。 |
 | Hunter Kit · 猎人装备 | 1.0.1 | 制作猎人服装和饰品，为猎人头盔换上短檐猎帽外观。 |
-| Extra Monsters · 额外怪物 | 3.6.2 | 流星雨预报当天去公告板接悬赏，日落后挑战神秘人，获得暗影宝珠召唤援军。 |
-| Wizard Staff · 巫师法杖 | 1.1.0 | 用岩石法杖、珍珠和雷电囊制作，施放可连续命中三个敌人的连锁闪电。 |
-| Ember Deep · 灰烬深庭 | 1.2.2 | 单人模式下，带 4 枚绿宝石碎片和 1 张矿井通行证，在当天首次下矿前选择第四层。取得四级载具许可证后，可向富兰克林委托炉心机甲，装上双锤交替挥击。 |
+| Extra Monsters · 额外怪物 | 3.7.3 | 流星雨预报当天去公告板接悬赏，日落后挑战神秘人，获得暗影宝珠召唤援军。 |
+| Wizard Staff · 巫师法杖 | 1.1.1 | 用岩石法杖、珍珠和雷电囊制作，施放可连续命中三个敌人的连锁闪电。 |
+| Ember Deep · 灰烬深庭 | 1.2.4 | 单人模式下，带 4 枚绿宝石碎片和 1 张矿井通行证，在当天首次下矿前选择第四层。取得四级载具许可证后，可向富兰克林委托炉心机甲，装上双锤交替挥击。 |
 | Island Planner · 岛屿规划 | 1.5.0 | 主岛户外按 **P**，选两个对角格预览范围，再确认批量施工。 |
 | Shared Island Progress · 岛屿进度共享 | 1.1.0 | 让访客参与部分岛屿进度和任务，例如富兰克林的「A Rare Ore」。 |
 | MPFix · 联机兼容补丁 | 1.1.0 | 处理多人模式下商店、物品说明和连续投料的兼容问题。 |
 | The Only QOL Mod Needed | 1.2.59 | 提供冲刺、二段跳、快捷收纳等可配置功能。 |
 | Expanded Shops · 商店扩展 | 1.0.41 | 扩充商店货架和目录选品。 |
-| Island Mods · 模组管理器 | 1.3.3 | 在游戏设置中切换模组、通过镜像更新，保留停用物品的编号。 |
+| Island Mods · 模组管理器 | 1.3.4 | 在游戏设置中切换模组、通过镜像更新，保留停用物品的编号。 |
 | Island Mods Boot · 启动组件 | 1.1.0 | 游戏启动时校验并应用暂存更新，再处理模组开关。 |
 
 </details>
@@ -101,9 +101,9 @@ Dinkum/
 
 - **找不到设置入口**　确认安装的是 Unity Mono x64 前置，检查上面的目录层级，再打开 `BepInEx/LogOutput.log` 搜索 `Island Mods`。
 - **提示 gameMvid 不匹配**　当前游戏程序集与发布包不兼容。请核对游戏版本或等待适配，避免强行覆盖 DLL。
-- **下载校验**　[本版 pack.json](https://github.com/xiangtian1729/Dinkum-mod/releases/download/v2026.12.28-2/pack.json) 列出了每个 DLL 的路径、大小和 SHA256。[最新更新清单](https://github.com/xiangtian1729/Dinkum-mod/releases/latest/download/pack.json) 供游戏内更新使用，无需手动安装。
-- **启动包 SHA256**　`F7373E5FC3A8530D3A396B8D328097A8C4F37D6D07DD8077FD49A20C193DCD23`
-- **精简包 SHA256**　`3CCB330E2B0E220A89C1F276181D4755843A4E2E08C7494A794B98E7D267D34B`
-- **整包 SHA256**　`2641302C5F68C870AFEB3ED2F2595ADE5DE39D0487F7BB87101EFDB79CE381AA`
+- **下载校验**　[本版 pack.json](https://github.com/xiangtian1729/Dinkum-mod/releases/download/v2026.12.29-1/pack.json) 列出了每个 DLL 的路径、大小和 SHA256。[最新更新清单](https://github.com/xiangtian1729/Dinkum-mod/releases/latest/download/pack.json) 供游戏内更新使用，无需手动安装。
+- **启动包 SHA256**　`A4D364F6C76F08FDF8A93D08041B2A9A93BC1AB6B2B1810406C516466FE5B270`
+- **精简包 SHA256**　`F1639426E114076839E95E0E05842377C48AE9D1576445F98121204B6EC94FAF`
+- **整包 SHA256**　`2EC7D23645214F22B18484DBF05D4131C106FD4D3DE3466C06C4CB78B497F54C`
 
 </details>
